@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ammar Elfeky — AI student and builder</title>
+<meta name="description" content="Ammar Elfeky, second-year AI student at Menoufia University. Small working projects in Python, C# and JavaScript.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Ammar Elfeky — AI student and builder">
+<meta property="og:description" content="Second-year AI student at Menoufia University. I build small things that actually run.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="#top">Ammar Elfeky</a>
+    <nav class="topbar__nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme-toggle" type="button" aria-label="Switch theme">
+      <span class="theme__sun" aria-hidden="true"></span>
+      <span class="theme__moon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow mono">Shebin El Kom, Egypt — open to AI, backend and data internships</p>
+      <h1 class="hero__name">Ammar<br>Elfeky<span class="hero__dot">.</span></h1>
+      <p class="lede">Second-year AI student at Menoufia University. I build small things that actually run: a drum machine in the browser, a chat server over raw sockets, a tool that checks an AI&rsquo;s numbers against the data it came from.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#work">See the work</a>
+        <a class="btn" href="mailto:ammarelfikey08@gmail.com">Email me</a>
+      </div>
+      <ul class="hero__meta mono">
+        <li>10 public repos</li>
+        <li>Python · C# · JavaScript</li>
+        <li>Cairo or remote</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="section__num mono">01</span>
+        <h2 class="section__title">Work</h2>
+        <p class="section__note">Each one was built to learn something I could not learn by reading about it. Everything below is public and runnable.</p>
+      </div>
+
+      <div class="cards">
+
+        <!-- ============================================================
+             NEXT PROJECT GOES HERE — the new flagship project, first card.
+             Copy the <article class="card reveal"> block below, paste it in
+             this spot, and change four things: the <h3>, the .card__kind
+             line, the paragraph, and the links. For the visual, either
+             reuse a class already in css/style.css (v-seq, v-term, v-plot,
+             v-check, v-table, v-json, v-api, v-ask, v-text, v-hr) or add a
+             new one next to them. Nothing else in the file needs to change.
+             ============================================================ -->
+
+        <article class="card reveal">
+          <div class="card__visual v-seq">
+            <div class="seq">
+              <div class="seq__head mono"><span>pattern A</span><span>112 bpm</span><span>swing 12%</span></div>
+              <div class="seq__grid" id="seq-grid"></div>
+              <div class="seq__foot mono"><span>kick</span><span>snare</span><span>hat</span><span>tom</span></div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>groovebox</h3>
+              <span class="mono card__kind">JavaScript · Web Audio</span>
+            </div>
+            <p>A drum machine in the browser: four patterns of sixteen steps, six synthesised drums, swing, and a WAV export. No samples and no audio files, every sound is built from oscillators and noise at the moment it plays.</p>
+            <div class="card__links">
+              <a href="https://seba3y7.github.io/groovebox/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/Seba3y7/groovebox" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-term">
+            <div class="term mono">
+              <div class="term__bar"><i></i><i></i><i></i><span>chat-server — dotnet run</span></div>
+              <div class="term__body">
+                <p><span class="t-in">&gt; /nick ammar</span></p>
+                <p><span class="t-out">* Welcome ammar. You are in #lobby.</span></p>
+                <p><span class="t-in">&gt; hello</span></p>
+                <p><span class="t-out">[lobby] ammar: hello</span></p>
+                <p><span class="t-out">* sara joined #lobby</span></p>
+                <p><span class="t-in">&gt; /rooms</span></p>
+                <p><span class="t-out">#lobby 2 · #music 0</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>chat-server</h3>
+              <span class="mono card__kind">C# · .NET 10 · Sockets</span>
+            </div>
+            <p>A multi-room chat server and console client with no web framework in between: plain TCP sockets, one task per connection, a line-based protocol, and the last twenty lines of a room replayed when you join it.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/chat-server" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-plot">
+            <div class="plot">
+              <div class="plot__label mono">error · log scale</div>
+              <svg viewBox="0 0 320 180" role="img" aria-label="Error falling over iterations for three root-finding methods">
+                <g class="plot__grid">
+                  <line x1="34" y1="20" x2="34" y2="150"></line>
+                  <line x1="34" y1="150" x2="304" y2="150"></line>
+                  <line x1="34" y1="107" x2="304" y2="107"></line>
+                  <line x1="34" y1="64" x2="304" y2="64"></line>
+                  <line x1="34" y1="20" x2="304" y2="20"></line>
+                </g>
+                <polyline class="plot__line plot__line--b" points="34,22 88,38 142,54 196,70 250,86 304,100"></polyline>
+                <polyline class="plot__line plot__line--n" points="34,24 78,52 122,96 166,132 210,146 254,149 304,150"></polyline>
+                <polyline class="plot__line plot__line--s" points="34,26 84,60 134,104 184,138 234,148 304,150"></polyline>
+                <g class="plot__axis mono">
+                  <text x="34" y="166">0</text>
+                  <text x="150" y="166">5</text>
+                  <text x="284" y="166">10</text>
+                  <text x="6" y="26">1e0</text>
+                  <text x="6" y="152">1e-9</text>
+                </g>
+              </svg>
+              <div class="plot__legend mono"><span class="k-b">bisection</span><span class="k-n">newton</span><span class="k-s">secant</span></div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>numerical-methods-visualizer</h3>
+              <span class="mono card__kind">JavaScript · Canvas</span>
+            </div>
+            <p>Bisection, Newton&ndash;Raphson and secant on any formula you type, with the iteration table, the guesses drawn on the curve and the error on a log scale. The expression parser is written by hand, so a formula can never run code.</p>
+            <div class="card__links">
+              <a href="https://seba3y7.github.io/numerical-methods-visualizer/" target="_blank" rel="noopener">Live</a>
+              <a href="https://github.com/Seba3y7/numerical-methods-visualizer" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-check">
+            <div class="check mono">
+              <div class="check__row"><span class="check__k">total revenue</span><span class="check__v">184,320.00</span><span class="check__ok">match</span></div>
+              <div class="check__row"><span class="check__k">orders</span><span class="check__v">1,204</span><span class="check__ok">match</span></div>
+              <div class="check__row"><span class="check__k">avg order value</span><span class="check__v">153.09</span><span class="check__ok">match</span></div>
+              <div class="check__row check__row--bad"><span class="check__k">refunds</span><span class="check__v">missing</span><span class="check__bad">reject</span></div>
+              <div class="check__foot">verification failed → report.rejected.md</div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>ai-report-verifier</h3>
+              <span class="mono card__kind">Python · LLM checking</span>
+            </div>
+            <p>Writes a sales report from a CSV, then checks every number in it against the figures normal code computed from the data. A wrong number, a missing total or a direction that contradicts the data and the draft is rejected, not saved.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/ai-report-verifier" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-table">
+            <div class="tbl mono">
+              <div class="tbl__head"><span>column</span><span>type</span><span>missing</span><span>summary</span></div>
+              <div class="tbl__row"><span>id</span><span>number</span><span>0</span><span>min 1, max 10</span></div>
+              <div class="tbl__row"><span>name</span><span>text</span><span>0</span><span>&ldquo;Omar&rdquo; ×3</span></div>
+              <div class="tbl__row"><span>joined</span><span>date</span><span>0</span><span>2018 → 2024</span></div>
+              <div class="tbl__row"><span>score</span><span>number</span><span>2</span><span>mean 82.38</span></div>
+              <div class="tbl__foot">10 rows · 5 columns · 2 duplicate rows</div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>csv-lab</h3>
+              <span class="mono card__kind">Node · zero dependencies</span>
+            </div>
+            <p>A terminal tool that profiles a CSV before you trust it: column types, missing cells, duplicate rows, min/max/mean, most common value. It can then write a cleaned copy with the duplicates dropped and the empty cells filled.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/csv-lab" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-json">
+            <div class="json mono">
+              <div class="json__req"><span class="m-get">GET</span> /books/1</div>
+              <pre>{
+  <span class="j-k">"title"</span>: <span class="j-s">"Clean Code"</span>,
+  <span class="j-k">"author"</span>: <span class="j-s">"Robert Martin"</span>,
+  <span class="j-k">"pages"</span>: <span class="j-n">464</span>,
+  <span class="j-k">"status"</span>: <span class="j-s">"finished"</span>,
+  <span class="j-k">"rating"</span>: <span class="j-n">5</span>
+}</pre>
+              <div class="json__foot">200 OK · postgres · docker compose up</div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>book-tracker-api</h3>
+              <span class="mono card__kind">FastAPI · PostgreSQL · Docker</span>
+            </div>
+            <p>A REST API for the books I am reading, with a real database behind it: SQLAlchemy models, Pydantic validation, status and rating rules, Docker Compose, and tests that run against a temporary SQLite database.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/book-tracker-api" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-api">
+            <div class="api mono">
+              <div class="api__row"><span class="m-post">POST</span><span class="api__p">/notes</span><span class="api__c">create</span></div>
+              <div class="api__row"><span class="m-get">GET</span><span class="api__p">/notes?search=</span><span class="api__c">list</span></div>
+              <div class="api__row"><span class="m-put">PUT</span><span class="api__p">/notes/{id}</span><span class="api__c">update</span></div>
+              <div class="api__row"><span class="m-del">DEL</span><span class="api__p">/notes/{id}</span><span class="api__c">delete</span></div>
+              <div class="api__foot">201 · 204 · 404 · sqlite</div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>notes-api</h3>
+              <span class="mono card__kind">FastAPI · SQLite</span>
+            </div>
+            <p>A small notes API where I worked out what a backend actually does: the right status codes, input validation, parameterised SQL so a search cannot inject anything, and tests for each endpoint.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/notes-api" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-ask">
+            <div class="ask mono">
+              <div class="ask__q">&gt; ask &ldquo;what does a left join keep&rdquo;</div>
+              <div class="ask__a">A LEFT JOIN keeps every row from the left table and fills the missing right side with NULL.</div>
+              <div class="ask__src">from sql-notes.md, line 10</div>
+              <div class="ask__foot">bm25 · offline · stdlib only</div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>local-doc-search</h3>
+              <span class="mono card__kind">Python · BM25 · stdlib</span>
+            </div>
+            <p>Searches a folder of notes and answers a question with the single sentence that fits it. BM25 ranking, an index that only re-reads files that changed, and no API key, no model, no network.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/local-doc-search" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-text">
+            <div class="txt mono">
+              <div class="txt__row"><span class="txt__k">words</span><span class="txt__bar"><i style="--w:82%"></i></span></div>
+              <div class="txt__row"><span class="txt__k">sentences</span><span class="txt__bar"><i style="--w:46%"></i></span></div>
+              <div class="txt__row"><span class="txt__k">keywords</span><span class="txt__bar"><i style="--w:64%"></i></span></div>
+              <div class="txt__row"><span class="txt__k">summary</span><span class="txt__bar"><i style="--w:30%"></i></span></div>
+              <div class="txt__foot">python analyzer.py sample.txt</div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>text-analyzer</h3>
+              <span class="mono card__kind">Python · CLI</span>
+            </div>
+            <p>My first proper Python tool: word and sentence counts, the keywords that matter after common words are dropped, and an extractive summary that scores sentences by how often their words appear.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/text-analyzer" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__visual v-hr">
+            <div class="hr mono">
+              <div class="hr__top"><span>HR management</span><span class="hr__roles">Admin · HR</span></div>
+              <ul class="hr__list">
+                <li>Departments</li>
+                <li>Employees</li>
+                <li>Attendance</li>
+                <li>Leave requests</li>
+                <li>Payroll</li>
+                <li>Reports</li>
+              </ul>
+              <div class="hr__foot">ASP.NET Core MVC · EF Core · SQL Server</div>
+            </div>
+          </div>
+          <div class="card__body">
+            <div class="card__top">
+              <h3>hr-management-system</h3>
+              <span class="mono card__kind">C# · ASP.NET Core MVC</span>
+            </div>
+            <p>My ITI .NET diploma graduation project: departments, employees, attendance, leave requests, payroll and reports, behind a login with Admin and HR roles. EF Core migrations, cookie authentication, Razor views.</p>
+            <div class="card__links">
+              <a href="https://github.com/Seba3y7/hr-management-system" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="stack">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="section__num mono">02</span>
+        <h2 class="section__title">Stack</h2>
+        <p class="section__note">What I have actually shipped with, not what I have watched a video about.</p>
+      </div>
+      <ul class="stack mono">
+        <li>Python</li><li>C#</li><li>JavaScript</li><li>C++</li><li>SQL</li>
+        <li>FastAPI</li><li>ASP.NET Core MVC</li><li>Entity Framework Core</li>
+        <li>PostgreSQL</li><li>SQL Server</li><li>SQLite</li>
+        <li>Docker</li><li>pytest</li><li>Node</li><li>Git</li><li>Web Audio API</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="section__head section__head--left">
+        <span class="section__num mono">03</span>
+        <h2 class="section__title">About</h2>
+      </div>
+      <div class="about__text">
+        <p>I am in my second year of an AI degree at Menoufia University, in Shebin El Kom. Most of what I know about code comes from finishing Harvard&rsquo;s CS50, a .NET diploma at ITI where I built the HR system above, and then rebuilding the same ideas until they worked without a tutorial.</p>
+        <p>I like the part of a project where something is wrong and I have to find out why: a step sequencer that drifts out of time, a join that drops rows, a number in a report that does not exist in the data. That last one turned into the report verifier, and it is the reason I do not trust a generated answer until something checks it.</p>
+        <p>Right now I am looking for an internship or junior role in AI, backend or data, in Cairo or remote, and for remote work that pays in dollars while I finish the degree.</p>
+        <p class="about__cv mono">CV on request &middot; <a href="mailto:ammarelfikey08@gmail.com">ammarelfikey08@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--contact" id="contact">
+    <div class="wrap">
+      <div class="section__head">
+        <span class="section__num mono">04</span>
+        <h2 class="section__title">Contact</h2>
+        <p class="section__note">Hiring, or just want the code behind something here? Either is fine.</p>
+      </div>
+      <div class="contact">
+        <a class="contact__link" href="mailto:ammarelfikey08@gmail.com">
+          <span class="contact__label mono">email</span>
+          <span class="contact__value">ammarelfikey08@gmail.com</span>
+        </a>
+        <a class="contact__link" href="https://github.com/Seba3y7" target="_blank" rel="noopener">
+          <span class="contact__label mono">github</span>
+          <span class="contact__value">github.com/Seba3y7</span>
+        </a>
+        <a class="contact__link" href="https://linkedin.com/in/ammar-elfikey-5082b9381" target="_blank" rel="noopener">
+          <span class="contact__label mono">linkedin</span>
+          <span class="contact__value">in/ammar-elfikey-5082b9381</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner mono">
+    <span>&copy; <span id="year">2026</span> Ammar Elfeky</span>
+    <span>Hand-written HTML, CSS and JavaScript. No template.</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
